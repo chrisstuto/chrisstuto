@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @chrisstuto
-- 👀 I’m interested in gearing up and learning for a DevOps position and mastering Python :>
-- 🌱 I’m currently studying for my Batchelors in Software Engineering!
-- 💞️ I’m looking to collaborate on............nothing.......I am but a loner learning the basics....kthx
-- 📫 How to reach me ... email me! christopherstuto@gmail.com
+- 👀 I’m a Security Engineer based out California :) 
+- 🌱 I’m currently studying for my Batchelors in Cybersecurity!
+- 💞️ I’m looking to collaborate on............nothing.......unless you are a microsoft sentinel wizard.
+- 📫 How to reach me ... email me! cstuto@chasmsec.io
 - 😄 Pronouns: ... he/him
 - ⚡ Fun fact: ... I was a sushi chef for 5+ years!
 
